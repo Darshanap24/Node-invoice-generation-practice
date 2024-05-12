@@ -1,0 +1,35 @@
+{
+  "name": "InvoiceServer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "dev": "nodemon mian.js",
+    "start": "node main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@cashfreepayments/cashfree-sdk": "^0.1.7",
+    "adm-zip": "^0.5.10",
+    "api": "^5.0.7",
+    "axios": "^1.3.4",
+    "cashfree-dropjs": "^1.1.5",
+    "cors": "^2.8.5",
+    "csvtojson": "^2.0.10",
+    "dotenv": "^16.0.3",
+    "ejs": "^3.1.8",
+    "express": "^4.18.2",
+    "express-fileupload": "^1.4.0",
+    "fast-csv": "^4.3.6",
+    "http-status-codes": "^2.2.0",
+    "moment": "^2.29.4",
+    "mongoose": "^6.10.0",
+    "node-fetch": "^2.6.9",
+    "nodemon": "^2.0.22",
+    "puppeteer": "^19.7.4",
+    "whatwg-url": "^12.0.1"
+  }
+}
